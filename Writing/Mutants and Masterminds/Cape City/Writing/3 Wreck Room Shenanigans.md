@@ -173,3 +173,5 @@ Finn dances through an intricate weave of footwork.
 "You are. Because you're scared you'll fall through the floor. Aren't you?"
 
 Before he can throw another punch, a lash licks across his shoulders, crackling with otherworldly energy.
+
+The blue energy wraps around him and he jerks, twitching as a strangled shout erupts from his throat. "Gaaaaaahd."
