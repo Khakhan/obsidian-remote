@@ -172,4 +172,4 @@ Finn dances through an intricate weave of footwork.
 
 "You are. Because you're scared you'll fall through the floor. Aren't you?"
 
-Before he can throw another punch, a lash
+Before he can throw another punch, a lash licks across his shoulders, crackling with otherworldly energy.
