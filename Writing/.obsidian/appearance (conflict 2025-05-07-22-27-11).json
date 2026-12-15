@@ -1,0 +1,15 @@
+{
+  "cssTheme": "ITS Theme",
+  "theme": "system",
+  "showViewHeader": true,
+  "enabledCssSnippets": [
+    "S - Callouts",
+    "S - Checkboxes",
+    "S - Dataview Cards",
+    "S - Embed Adjustments",
+    "S - Encoded Fonts",
+    "S - Encoded Icons",
+    "S - Folder Styles Rewritten",
+    "S - Images Adjustments"
+  ]
+}

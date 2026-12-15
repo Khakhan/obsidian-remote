@@ -1,0 +1,38 @@
+{
+  "userAdmonitions": {
+    "inf0box": {
+      "type": "inf0box",
+      "color": "#7d7d7d",
+      "icon": {
+        "name": "info",
+        "type": "fas"
+      },
+      "command": false,
+      "title": "infobox",
+      "injectColor": true,
+      "noTitle": true
+    }
+  },
+  "syntaxHighlight": false,
+  "copyButton": false,
+  "version": "12.0.11",
+  "autoCollapse": false,
+  "defaultCollapseType": "open",
+  "injectColor": true,
+  "parseTitles": true,
+  "dropShadow": true,
+  "hideEmpty": false,
+  "icons": [
+    "fas"
+  ],
+  "rpgDownloadedOnce": false,
+  "useSnippet": false,
+  "snippetPath": "custom-admonitions.9edfd0",
+  "useFontAwesome": false,
+  "open": {
+    "admonitions": true,
+    "icons": true,
+    "other": true,
+    "advanced": false
+  }
+}

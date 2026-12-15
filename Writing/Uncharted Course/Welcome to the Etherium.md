@@ -1,0 +1,12 @@
+---
+tags:
+  - unchartedCourse
+  - writing
+---
+The Etherium is a space that contains breathable air and living creatures, as well as small island-like bodies that seem to float among the stars. Below the Etherium is an airless Void, that some enterprising Spacers don specialized suits to explore, or mine and scavenge whatever valuable items can be found within the near-empty expanse. Certain sections of the Etherium flow continuously in streams called Currents, these Currents are used by ships to travel quickly from planet to planet. Those Currents that have been mapped thoroughly are immensely useful for trade and for reinforcing front-lines during war. As far as anyone knows, the Etherium and the Void under it go on forever; containing millions of stars and thousands of planets. 
+
+While it is possible to breathe in the Etherium, that is not to say that is not without hazards. The Etherium will tear apart a leaky or ill-built starship, and sailing too close to an exploding sun or black hole has been the death of more than one fool-hardy captain and crew. Not every Current has been fully mapped and some lead to deadly dangers, and not a few are trafficked by pirates seeking to make a living outside of the Guild’s sponsorship. The Void poses its own dangers and venturing into the Void without the proper protective gear is a death sentence, killing most within seconds, making it a destination only for the obscenely stupid… or desperate.
+
+The oldest Current led the leaders of the Unified Alliance of Guilds to a startling discovery. The remains of an ancient civilization, called the Arcturians, as near as their language could be deciphered, who had been exploring the Etherium before most planets had even discovered the mysteries of fire. The Arcturians spread far throughout the Etherium and colonized many planets, before mysteriously vanishing without a trace. For reasons unknown, the Arcturians never colonized within a certain distance of the Core. 
+
+A large part, and some would say the safest part, of the Etherium are the Core Worlds, the seat of the Unified Alliance of Guild’s power. Located in the center of the Cornucopia, a Wellspring, a huge convergence of Currents, the Core contains most of the inhabited worlds as well as their colonies. Outside of the Core is the Outer Etherium: a loose collection of territories occupied by peoples not affiliated with the Guilds, ruled by emperors, kings, and despots, all actively seeking to remain their own individual cultures.

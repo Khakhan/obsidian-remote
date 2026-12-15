@@ -1,0 +1,263 @@
+{
+  "main": {
+    "id": "dd1208fda1e134e7",
+    "type": "split",
+    "children": [
+      {
+        "id": "c931c3bcb2cc4700",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a2754a976e10bd9c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hamish Somervell, General.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hamish Somervell, General"
+            }
+          },
+          {
+            "id": "f1fedcfa39c3fa74",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "af7f546681b4905a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3 Wreck Room Shenanigans"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ffd1400c3878865c",
+    "type": "split",
+    "children": [
+      {
+        "id": "02297c44fa2bf841",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d72795e972c292a5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 489.5
+  },
+  "right": {
+    "id": "06118ae8d3a80127",
+    "type": "split",
+    "children": [
+      {
+        "id": "1a8e05c9410b435c",
+        "type": "tabs",
+        "dimension": 35.81363004172462,
+        "children": [
+          {
+            "id": "877c61741a12d749",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "5f45f62b8e706e26",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          },
+          {
+            "id": "84c4569ed329da62",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "9228bc47d7e7b542",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "dices",
+              "title": "Dice Tray"
+            }
+          }
+        ]
+      },
+      {
+        "id": "2a9c48663ec8c5dd",
+        "type": "tabs",
+        "dimension": 64.18636995827538,
+        "children": [
+          {
+            "id": "52ab064869733315",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "4a6ff690cde6a9ef",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "bf51ae4c51d93c9c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "alphabetical",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 496.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "omnisearch:Omnisearch": false,
+      "switcher:Open quick switcher": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": true,
+      "templater-obsidian:Templater": false,
+      "command-palette:Open command palette": false,
+      "iconic:Open rulebook": true,
+      "templates:Insert template": true,
+      "graph:Open graph view": true,
+      "obsidian42-brat:BRAT": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "af7f546681b4905a",
+  "lastOpenFiles": [
+    "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
+    "Untitled.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hamish Somervell, General.md",
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Telepathy.md",
+    "Mutants and Masterminds/Cape City/Lore/IV Legends/Artifacts.md",
+    "Mutants and Masterminds/Cape City/Lore/IV Legends/Astral Plane.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fulcrum.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/Minutemen Cybernetics.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/SaturnTech.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Bastion.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Guardsmen.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Temperaments.md",
+    "Mutants and Masterminds/Cape City/Writing/1.1 Interlude 1.md",
+    "Mutants and Masterminds/Cape City/Writing/Initiative.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Nathaniel Roth, General.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Whisper.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Yaoguai.md",
+    "Ω Assets/Templates/Character Bios.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Psion.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Solar Flare.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/App A - Character Roster.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Sparrow.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Timah.md",
+    "Player Posts/Player Applications",
+    "Pathfinder 2E/Mechanics",
+    "Tales From Level 12",
+    "Ω Assets/Images/fy9QjYmP_o.png",
+    "Ω Assets/Images/plague_victim.png",
+    "Ω Assets/Images/MkOpFdY4_o.png",
+    "Ω Assets/Images/HnkUooaD_o.png",
+    "Uncharted Course/Lore",
+    "Uncharted Course",
+    "Neon Apocalypse/Places",
+    "Neon Apocalypse",
+    "World of Darkness/Vampire the Masquerade",
+    "World of Darkness",
+    "Player Posts/Splintered State",
+    "Ω Assets/dnd-group-Cropped-2310161314.webp",
+    "z_assets/b5e329edf0a46166c462badf92d20eab.jpg",
+    "z_assets/coin.webp"
+  ]
+}

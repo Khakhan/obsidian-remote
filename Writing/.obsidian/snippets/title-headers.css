@@ -1,0 +1,11 @@
+/* Hardcode Noto Sans for Note Titles (Inline and Tab Titles) */
+.inline-title, 
+.workspace-tab-header-tab-title {
+    font-family: 'Noto Sans', sans-serif !important;
+}
+
+/* Hardcode Noto Sans for all Header Levels (H1 to H6) */
+.cm-header-1, .cm-header-2, .cm-header-3, .cm-header-4, .cm-header-5, .cm-header-6,
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Sans', sans-serif !important;
+}

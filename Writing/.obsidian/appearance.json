@@ -1,0 +1,24 @@
+{
+  "cssTheme": "ITS Theme",
+  "enabledCssSnippets": [
+    "S - Callouts",
+    "S - Checkboxes",
+    "S - Dataview Cards",
+    "S - Embed Adjustments",
+    "S - Encoded Fonts",
+    "S - Encoded Icons",
+    "S - Folder Styles Rewritten",
+    "S - Images Adjustments",
+    "Images Adjustments",
+    "tab-blur-fix",
+    "custom-fonts",
+    "title-headers"
+  ],
+  "interfaceFontFamily": "",
+  "textFontFamily": "",
+  "monospaceFontFamily": "",
+  "theme": "obsidian",
+  "baseFontSize": 14,
+  "accentColor": "",
+  "showRibbon": true
+}

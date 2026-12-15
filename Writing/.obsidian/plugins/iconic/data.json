@@ -1,0 +1,539 @@
+{
+  "biggerIcons": "mobile",
+  "clickableIcons": "desktop",
+  "showAllFileIcons": true,
+  "showAllFolderIcons": true,
+  "minimalFolderIcons": true,
+  "showMarkdownTabIcons": true,
+  "showTitleIcons": true,
+  "showTagPillIcons": false,
+  "showMenuActions": true,
+  "showSuggestionIcons": false,
+  "showQuickSwitcherIcons": true,
+  "showMoveFileIcons": true,
+  "showItemName": "desktop",
+  "useSearchKeywords": "on",
+  "maxSearchResults": 50,
+  "colorPicker1": "list",
+  "colorPicker2": "rgb",
+  "uncolorHover": false,
+  "uncolorDrag": false,
+  "uncolorSelect": false,
+  "uncolorQuick": false,
+  "maxBackups": 2,
+  "dialogState": {
+    "iconMode": true,
+    "emojiMode": false,
+    "rulePage": "folder"
+  },
+  "appIcons": {},
+  "tabIcons": {},
+  "fileIcons": {
+    "Advent_Icarus/Lore/Science & Culture.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Advent_Icarus/Lore/Senatorial Space.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Advent_Icarus/Welcome to the Consortium.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Advertisements/A Hidden World - Campaign Ad.md": {
+      "icon": "lucide-clapperboard",
+      "color": "yellow"
+    },
+    "Advertisements/Aftermath - Campaign Ad.md": {
+      "icon": "lucide-clapperboard",
+      "color": "yellow"
+    },
+    "Advertisements/Elster University - Campaign Ad.md": {
+      "icon": "lucide-clapperboard",
+      "color": "yellow"
+    },
+    "Advertisements/Tales from Level 12.md": {
+      "icon": "lucide-clapperboard",
+      "color": "yellow"
+    },
+    "Briarcrest/Lore/Factions & Dangers/Hounds of God.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Briarcrest/Lore/Factions & Dangers/Mortals.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Briarcrest/Lore/Factions & Dangers/The Blood Courts.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Briarcrest/Lore/Factions & Dangers/The Inquisition.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Briarcrest/Things Go Bump.md": {
+      "icon": "lucide-shield-alert",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/I History": {
+      "icon": "lucide-book-open-text",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/I History/Bay City Blast.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/I History/Bay City Plague.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/I History/Timeline of Cape City.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/II Life/Espers.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/II Life/Metahumans.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/II Life/Nephilim.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/III Geography/Classification System.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/III Geography/Department of Meta-Human Affairs.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/III Geography/Elster University.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/III Geography/HCP Syllabus.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/III Geography/Hero Certification Program.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/IV Legends/Artifacts.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/IV Legends/Astral Plane.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/IV Legends/The Cuckoo.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/IV Legends/The Fallen.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/App A - Character Roster.md": {
+      "icon": "lucide-list-ordered",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/'The Academy'.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/High Table.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/Minutemen Cybernetics.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/Outfit.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/SaturnTech.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Bastion.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Guardsmen.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Temperaments.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md": {
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fulcrum.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hamish Somervell, General.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hammerspace.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Harbinger.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hippokrates.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Ice Queen.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Instructor.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Jackie Angel.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Javelin.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Khamsin.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Nathaniel Roth, General.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Neith.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Nellie Ramirez.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Nicky the Roman.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Phase.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Psion.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Solar Flare.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Soviet Hero.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Sparrow.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Timah.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Vox Populi.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Whisper.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Xiezhi.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Yaoguai.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules": {
+      "icon": "lucide-info"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Advantages.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Animals.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Conflicts.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Extra Effort.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Power Effects.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Power Modifiers.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Telepathy.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Terminology.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Wealth.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/VI Rules/Weapons Locker.md": {
+      "icon": "lucide-flag",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Work-in-Progress/Hollow Earth.md": {
+      "icon": "lucide-construction",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Work-in-Progress/Homo mermani.md": {
+      "icon": "lucide-construction",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Work-in-Progress/Lemuria.md": {
+      "icon": "lucide-construction",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Work-in-Progress/Telepathy (HERO 6).md": {
+      "icon": "lucide-construction",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Work-in-Progress/Vampires.md": {
+      "icon": "lucide-construction",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Writing": {
+      "icon": "lucide-scroll-text"
+    },
+    "Mutants and Masterminds/Cape City/Writing/1 Welcome Freshmen.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Writing/1.1 Interlude 1.md": {
+      "icon": "lucide-pause",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Writing/2 A Second Chance at First Impressions.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Writing/Class Schedules.md": {
+      "icon": "lucide-calendar-clock",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Writing/Initiative.md": {
+      "icon": "lucide-calculator",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Misc. Writing/Catching the Bus.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter 0 Prologue.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter I Vindicated.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter II Fledgling.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter III ecnegludnI lfeS sseldniM.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter IV Iron Man.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter IX Jessie’s Girl.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter V If Tomorrow Never Comes.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter VI Smoking in the Boy’s Room.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter VII Push.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter VIII The Power of Love.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Mutants and Masterminds/Oubliette/Chapter X Why Can’t We Be Friends.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
+    "Neon Apocalypse/Creatures of the World After.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Neon Apocalypse/Living in the World After.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Neon Apocalypse/Places of the World After.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Uncharted Course/Lore/Life in the Etherium.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Uncharted Course/Lore/People of the Etherium.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Uncharted Course/Lore/The Core Worlds.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Uncharted Course/Lore/The Lost and the Gifted.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Uncharted Course/Lore/The Unified Alliance of Guilds.md": {
+      "icon": "lucide-scroll",
+      "color": "red"
+    },
+    "Uncharted Course/Welcome to the Etherium.md": {
+      "icon": "lucide-shield-alert",
+      "color": "red"
+    },
+    "Ω Assets": {
+      "icon": "lucide-paperclip",
+      "color": "red"
+    },
+    "Ω Assets/Images": {
+      "icon": "lucide-image",
+      "color": "red"
+    },
+    "Ω Assets/Images/HnkUooaD_o.png": {
+      "icon": "lucide-image",
+      "color": "red"
+    },
+    "Ω Assets/Images/MkOpFdY4_o.png": {
+      "icon": "lucide-image",
+      "color": "red"
+    },
+    "Ω Assets/Images/fy9QjYmP_o.png": {
+      "icon": "lucide-image",
+      "color": "red"
+    },
+    "Ω Assets/Images/plague_victim.png": {
+      "color": "red"
+    },
+    "Ω Assets/Templates/Character Bios.md": {
+      "icon": "templater-icon",
+      "color": "red"
+    },
+    "Ω Assets/Templates/Unicode Icons.md": {
+      "icon": "templater-icon",
+      "color": "red"
+    }
+  },
+  "bookmarkIcons": {},
+  "tagIcons": {},
+  "propertyIcons": {},
+  "ribbonIcons": {},
+  "fileRules": [],
+  "folderRules": [
+    {
+      "id": "Ggu3t",
+      "name": "Asset",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "Ω Assets/Images"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-image",
+      "color": "red"
+    },
+    {
+      "id": "63HpW",
+      "name": "Templates",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "path",
+          "operator": "is",
+          "value": "Ω Assets/Templates"
+        }
+      ],
+      "enabled": true,
+      "icon": "templater-icon",
+      "color": "red"
+    }
+  ],
+  "biggerSearchResults": "mobile"
+}

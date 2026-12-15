@@ -1,0 +1,15 @@
+/* Import Noto Sans from Google Fonts */
+@import url('https://googleapis.com');
+
+/* Apply Noto Sans globally across Obsidian */
+:root {
+    --font-default: 'Noto Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-interface: 'Noto Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-text: 'Noto Sans', sans-serif;
+    --font-monospace: 'Noto Sans Mono', monospace; /* Optional: If you want Noto Mono too */
+}
+
+/* Ensure headings also use Noto Sans */
+.cm-header, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Sans', sans-serif !important;
+}
