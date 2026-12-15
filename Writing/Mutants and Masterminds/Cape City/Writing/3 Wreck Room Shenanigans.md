@@ -175,3 +175,7 @@ Finn dances through an intricate weave of footwork.
 Before he can throw another punch, a lash licks across his shoulders, crackling with otherworldly energy.
 
 The blue energy wraps around him and he jerks, twitching as a strangled shout erupts from his throat. "Gaaaaaahd."
+
+The various pockets of emptiness disappear as Finn's body slump to the ground.
+
+Somewhere in the warehouse, a shout of anger echoes off the containers.
