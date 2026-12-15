@@ -170,3 +170,4 @@ One individual remains missing. Finn, despite his attack, is nowhere to be found
 
 Finn dances through an intricate weave of footwork. 
 
+"You are. Because you're scared you'll fall through the floor. Aren't you?"
