@@ -16,7 +16,7 @@ tags:
 **Statblock:**
 STR 2, STA 4, AGL 4, DEX 4, FGT 5, INT 3, AWE 3, PRE 1
 
-**SKILLS:** Acrbatics 4 (+8), Athletics 6 (+8), Close Combat: Unarmed 3 (+8), Deception 12 (+13), Expertise: Teacher 3 (+6), Insight 9 (+12), Intimidation 0 (+1), Perception 4 (+7), Persuasion 4 (+), Stealth 2 (+6), Technology 4 (+7), Vehicles 2 (+6)
+**SKILLS:** Acrobatics 4 (+8), Athletics 6 (+8), Close Combat: Unarmed 3 (+8), Deception 12 (+13), Expertise: Teacher 3 (+6), Insight 9 (+12), Intimidation 0 (+1), Perception 4 (+7), Persuasion 4 (+5), Stealth 2 (+6), Technology 4 (+7), Vehicles 2 (+6)
 
 **ADVANTAGES:** Assessment, Defensive Attack, Defensive Roll 3, Improved Trip, Seize Initiative, Set-up, Taunt
 
