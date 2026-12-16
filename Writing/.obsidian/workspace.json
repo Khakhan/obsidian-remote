@@ -119,7 +119,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -136,6 +135,16 @@
               "state": {},
               "icon": "dices",
               "title": "Dice Tray"
+            }
+          },
+          {
+            "id": "c5629944d440c228",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ]
@@ -214,10 +223,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "45ec303fbe8f1e53",
+  "active": "877c61741a12d749",
   "lastOpenFiles": [
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hammerspace.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hammerspace.md",
     "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
     "Untitled.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hamish Somervell, General.md",
