@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -119,6 +119,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -223,7 +224,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "877c61741a12d749",
+  "active": "af7f546681b4905a",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hammerspace.md",
