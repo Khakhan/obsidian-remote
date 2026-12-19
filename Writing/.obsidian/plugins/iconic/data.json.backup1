@@ -178,7 +178,8 @@
       "color": "red"
     },
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md": {
-      "color": "red"
+      "color": "red",
+      "icon": "lucide-flag"
     },
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md": {
       "icon": "lucide-flag",
