@@ -6,10 +6,10 @@ tags:
 ---
 ### Character Name
 
-**Real Name:** Clarissa 
-**Height / Weight:** 
-**Hair / Eyes:** 
-**Place of Birth:** 
+**Real Name:** Clarissa "Rissa" Reyes
+**Height / Weight:** 5'6" /  120 lbs.
+**Hair / Eyes:** Blonde / Blue
+**Place of Birth:** Long Island, New York (August 8)
 **First Appearance:** 
 
 **Biography:**
