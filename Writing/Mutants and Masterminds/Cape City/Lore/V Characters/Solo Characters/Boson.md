@@ -9,7 +9,7 @@ tags:
 **Real Name:** Clarissa "Rissa" Reyes
 **Height / Weight:** 5'6" /  120 lbs.
 **Hair / Eyes:** Blonde / Blue
-**Place of Birth:** Long Island, New York (August 8)
+**Place of Birth:** Long Island, New York (August 8, 2004)
 **First Appearance:** 
 
 **Biography:**
@@ -21,14 +21,10 @@ STR 1, STA 3, AGL 2, DEX 2, FGT 4, INT 3, AWE 2, PRE 0
 
 **ADVANTAGES:** Defensive Roll 3, Extraordinary Effort, Leadership, Teamwork
 
-**POWERS:** **Force Field** Create Force Field 13 (Feature (May be Interposed)), Precise, Stationary, Subtle 2, Dynamic (*Alternate Powers:* **AE Atmosphere Field** Shapeable Area Immunity 7 (All environmental conditions, Suffocation), **DAE Force Blast** Ranged Damage 9, Subtle 2, Variable Descriptor (Any physical), **AE Flight Platforms** Flight 4 (30 mph), Platform, **DAE**)
+**POWERS:** **Force Field** Create Force Field 13 (Feature (May be Interposed)), Precise, Stationary, Subtle 2, Dynamic (*Alternate Powers:* **AE Atmosphere Field** Shapeable Area Immunity 7 (All environmental conditions, Suffocation), **DAE Force Manipulation** Damaging Move Object 9, Subtle 2, **DAE Force Blast** Ranged Damage 9, Subtle 2, Variable Descriptor (Any physical), **AE Flight Platforms** Flight 4 (30 mph), Platform, **DAE Force Ram** 60' Line Area Damage 8, **DAE Hard Force Fields** Create Force Field 9 (Feature (May be Interposed), Impervious, Stationary, Subtle 2, **DAE Mobile Force Fields** Movable Create Force Fields (Features (May be Interposed), Subtle 2))
 
-**EQUIPMENT:**
+**OFFENSES:** Force Blast +7 (Ranged Damage 9), Force Ram (Area Damage 8), Unarmed +8 (Damage 1)
 
-**OFFENSES:**
-
-**DEFENSES:** Dodge #, Parry #, Fortitude #, Toughness #, Will #
+**DEFENSES:** Dodge 8, Parry 8, Fortitude 5, Toughness 6 / 3, Will 7
 
 **COMPLICATIONS:**
-
-*Abilities # • Powers # • Advantages # • Skills # • Defenses # = Total #* 
