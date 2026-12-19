@@ -15,13 +15,13 @@ tags:
 **Biography:**
 
 **Statblock:**
-STR 0, STA 0, AGL 0, DEX 0, FGT 0, INT 0, AWE 0, PRE 0
+STR 1, STA 3, AGL 2, DEX 2, FGT 4, INT 3, AWE 2, PRE 0
 
-**SKILLS:** 
+**SKILLS:** Acrobatics 1 (+3), Athletics 3 (+4), Close Combat: Unarmed 4 (+8), Deception 2 (+2), Expertise: ??? 3 (+6), Insight 0 (+2), Intimidation 0 (+0), Perception 0 (+2), Persuasion 6 (+6), Ranged Combat: Force Field 5 (+7), Stealth 0 (+2), Technology 2 (+5)
 
-**ADVANTAGES:** 
+**ADVANTAGES:** Defensive Roll 3, Extraordinary Effort, Leadership, Teamwork
 
-**POWERS:**
+**POWERS:** **Force Field** Create Force Field 13 (Feature (May be Interposed)), Precise, Stationary, Subtle 2, Dynamic (*Alternate Powers:* **AE Atmosphere Field** Shapeable Area Immunity 7 (All environmental conditions, Suffocation), **DAE Force Blast** Ranged Damage 9, Subtle 2, Variable Descriptor (Any physical), **AE Flight Platforms** Flight 4 (30 mph), Platform, **DAE**)
 
 **EQUIPMENT:**
 
