@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -224,7 +224,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "877c61741a12d749",
+  "active": "45ec303fbe8f1e53",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
