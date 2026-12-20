@@ -8,12 +8,12 @@ tags:
 ### Nellie Ramirez
 
 **Real Name:** Eleanor Guadalupe Ramirez
-**Height / Weight:** 
-**Hair / Eyes:** 
-**Place of Birth:** 
+**Height / Weight:** 5'2" / 128 lbs.
+**Hair / Eyes:** Brown / Dark Brown
+**Place of Birth:** Brockton, Massachusetts (April 20, 2005)
 **First Appearance:** Cape City: Elster University #1
 
-**Biography:** Hired to be the au pair of Mikaela Garrett after the emergence of her abilities, Nellie has formed a relationship more akin to an adopted sister to her charge than to a guardian. A massive fan of music and the culinary arts, she can mostly be found in her off-time making a mess of the nearest kitchen, blaring anything 
+**Biography:** Hired to be the au pair of Mikaela Garrett after the emergence of her abilities, Nellie has formed a relationship more akin to an adopted sister to her charge than to a guardian. A massive fan of music and the culinary arts, she can mostly be found in her off-time making a mess of the nearest kitchen, blaring anything from Mozart to New Kids.
 
 **Statblock:**
 STR 1, STA 2, AGL 2, DEX 2, FGT 4, INT 0, AWE 1, PRE 0
