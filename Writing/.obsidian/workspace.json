@@ -22,48 +22,6 @@
             }
           },
           {
-            "id": "45ec303fbe8f1e53",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Boson.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Boson"
-            }
-          },
-          {
-            "id": "d2798b29824e62fb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hammerspace.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Hammerspace"
-            }
-          },
-          {
-            "id": "653f6bbddab58634",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Player Posts/Splintered State/Mama Grizz Character Posts.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Mama Grizz Character Posts"
-            }
-          },
-          {
             "id": "948201565c8937fa",
             "type": "leaf",
             "state": {
@@ -104,9 +62,23 @@
               "icon": "lucide-file",
               "title": "Fenghuang"
             }
+          },
+          {
+            "id": "9371bbd9508772b8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/App A - Character Roster.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "App A - Character Roster"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -280,10 +252,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47a3c46e37cfe9a4",
+  "active": "36ad8b33b55ebdbb",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Lore/V Characters/App A - Character Roster.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fenghuang.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fulcrum.md",
     "Mutants and Masterminds/Cape City/Lore/VI Rules/Advantages.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Nellie Ramirez.md",
@@ -307,7 +280,6 @@
     "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/SaturnTech.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Bastion.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Guardsmen.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Groups/The Temperaments.md",
     "Player Posts/Player Applications",
     "Pathfinder 2E/Mechanics",
     "Tales From Level 12",
