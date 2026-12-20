@@ -1,8 +1,7 @@
 ---
 tags:
-  - template
-  - lore
   - capeCity
+  - metaHuman
 ---
 ### Character Name
 

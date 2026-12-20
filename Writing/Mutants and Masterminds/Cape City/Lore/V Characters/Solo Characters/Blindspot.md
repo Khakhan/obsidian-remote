@@ -1,7 +1,7 @@
 ---
 tags:
-  - lore
   - capeCity
+  - esper
 ---
 ### Blindspot
 
