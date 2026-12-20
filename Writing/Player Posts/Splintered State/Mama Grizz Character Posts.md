@@ -135,4 +135,6 @@ He looks at Winnie, an inadvertent smile twisting on his brutish face. "Yea. Kee
 ---
 Grizz led the way, leaning into the doorway of the room and paused seeing the purpled face and unseeing eyes.
 
-"Fraaaahhhhggg. Drek all on the fan." Grizz blows out a breath. "I got 2 comms nearby. ... This feels real bad. Like, *"
+"Fraaaahhhhggg. Drek all on the fan." Grizz blows out a breath. "I got 2 comms nearby. ... This feels real bad. Like, *stupid* bad. Both eyes out, if you can get more eyes, put them out too."
+
+Grizz flicked his eyes through the room, scanning for any obvious threats. "Nano, nothing gonna blow me beyond the high heavens if I go in?"
