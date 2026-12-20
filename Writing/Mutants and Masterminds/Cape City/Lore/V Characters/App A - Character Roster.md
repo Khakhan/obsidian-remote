@@ -50,7 +50,7 @@ tags:
 - [[Seen]]
 - [[Sparrow]]
 - [[Solar Flare]]
-- [[Soviet Hero]]
+- Soviet Hero
 - Tempest
 - [[Timah]]
 - Vanderdecken
