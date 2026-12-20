@@ -13,7 +13,7 @@ tags:
 **Place of Birth:** 
 **First Appearance:** Cape City: Elster University #1
 
-**Biography:**
+**Biography:** Hired to be the au pair of Mikaela Garrett after the emergence of her abilities, Nellie has formed a relationship more akin to an adopted sister
 
 **Statblock:**
 STR 1, STA 2, AGL 2, DEX 2, FGT 4, INT 0, AWE 1, PRE 0
