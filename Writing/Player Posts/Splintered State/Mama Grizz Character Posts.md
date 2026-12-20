@@ -135,3 +135,4 @@ He looks at Winnie, an inadvertent smile twisting on his brutish face. "Yea. Kee
 ---
 Grizz led the way, leaning into the doorway of the room and paused seeing the purpled face and unseeing eyes.
 
+"Fraaaahhhhggg. Drek all on the fan." Grizz blows out a breath. "I got 2 comms nearby. ... This feels real bad. Like, *"
