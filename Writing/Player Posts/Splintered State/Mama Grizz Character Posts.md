@@ -131,3 +131,6 @@ Grizz pointed at Harry. "You. *Delgada.* Can you follow me like you checked the 
 He points to Carrion. "Keep my face out of it as long as possible. Keep me *gnomo*, I don't care, just hide my face."
 
 He looks at Winnie, an inadvertent smile twisting on his brutish face. "Yea. Keep an eye. Two if ya got em." He turns away into the stairwell. "I did like you most." He pointed a finger gun at her. "Pow." An old trademark of the Gunpowder Gals.
+
+---
+Grizz led the way, 
