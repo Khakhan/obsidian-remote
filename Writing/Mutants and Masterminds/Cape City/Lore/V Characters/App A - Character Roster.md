@@ -29,8 +29,8 @@ tags:
 - [[Hippokrates]]
 - [[Ice Queen]]
 - [[Instructor]]
-- [[Javelin]]
 - [[Jackie Angel]]
+- [[Javelin]]
 - Jin Shan
 - [[Khamsin]]
 - Lilith
