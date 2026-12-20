@@ -36,6 +36,16 @@
             }
           },
           {
+            "id": "418b0d1dc86a54ee",
+            "type": "leaf",
+            "state": {
+              "type": "swar8080/AVAILABLE_PLUGIN_UPDATES",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin Updates"
+            }
+          },
+          {
             "id": "45ec303fbe8f1e53",
             "type": "leaf",
             "state": {
@@ -64,7 +74,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -238,7 +248,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "af7f546681b4905a",
+  "active": "418b0d1dc86a54ee",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Boson.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hammerspace.md",
