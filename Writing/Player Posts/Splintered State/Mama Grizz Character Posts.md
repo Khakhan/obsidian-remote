@@ -133,4 +133,5 @@ He points to Carrion. "Keep my face out of it as long as possible. Keep me *gnom
 He looks at Winnie, an inadvertent smile twisting on his brutish face. "Yea. Keep an eye. Two if ya got em." He turns away into the stairwell. "I did like you most." He pointed a finger gun at her. "Pow." An old trademark of the Gunpowder Gals.
 
 ---
-Grizz led the way, 
+Grizz led the way, leaning into the doorway of the room and paused seeing the purpled face and unseeing eyes.
+
