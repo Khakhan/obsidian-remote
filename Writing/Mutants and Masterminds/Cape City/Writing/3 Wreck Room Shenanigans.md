@@ -184,6 +184,7 @@ Somewhere in the warehouse, a shout of anger echoes off the containers.
 
 In the distance, an ear-ringing _BOOOOOONG_ echoes amid the containers. A manic laugh follows.
 
-**"Run, run, as fast as you can."**
+"Run, run, as fast as you can."
 
 ---
+

@@ -25,7 +25,7 @@ STR -2 STA -2 AGL -2 DEX 0 FGT 0 INT 5 AWE 5 PRE 3
 
 **OFFENSES:** Initiative -2
 
-Unarmed +0 (Damage -2)
+Unarmed +0 (Damage -2, DC 13)
 
 **DEFENSES:** Dodge 4, Parry 4, Fort -2, Toughness -2, Will 5
 
