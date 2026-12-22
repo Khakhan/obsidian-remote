@@ -188,3 +188,6 @@ In the distance, an ear-ringing _BOOOOOONG_ echoes amid the containers. A manic 
 
 ---
 
+The mental picture of the warehouse that Hector had provided shifted, shuddered and changed. One by one the blank spots changed, filling in, as the surroundings altered in real-time.
+
+Anya moves through the containers, closing on the nearest spot, Hector reappears near her without a sound. "Atlanta is closing on the far end. Pincer maneuver." He flickers through the empty space, a singular step taking him much further than it should. "Naomi is *pissed"
