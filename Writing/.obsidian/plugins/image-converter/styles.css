@@ -2341,10 +2341,15 @@ button.image-converter-encoder-detected:hover,
 /* CROP */
 .crop-tool-modal .modal {
 	position: fixed;
-	/* Centred; Crop.ts sets the width and height */
+	display: flex;
+	flex-direction: column;
+	/* Centred, and the same size for every image: the largest dialog Obsidian
+	   allows. The image is scaled to fit inside it */
 	top: 50%;
 	left: 50%;
 	transform: translate(-50%, -50%);
+	width: var(--dialog-max-width, 80vw);
+	height: var(--dialog-max-height, 85vh);
 	border-radius: var(--radius-m);
 	padding: 0;
 	overflow: hidden;
@@ -2354,9 +2359,15 @@ button.image-converter-encoder-detected:hover,
 	/* margin-top: auto; */
 }
 
+.crop-tool-modal .modal > .modal-content {
+	flex: 1;
+	min-height: 0;
+	overflow: hidden;
+}
+
 .crop-tool-modal .crop-modal-wrapper {
-	display: flex;
-	flex-direction: column;
+	display: grid;
+	grid-template-rows: auto minmax(0, 1fr) auto;
 	height: 100%;
 	background-color: var(--background-primary);
 	border-radius: var(--radius-m);
@@ -2377,7 +2388,11 @@ button.image-converter-encoder-detected:hover,
 	position: relative;
 	width: 100%;
 	height: 100%;
-	/* overflow: hidden; Contain the overlay */
+	display: grid;
+	grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+	place-items: center;
+	/* For the cqw and cqh below */
+	container-type: size;
 }
 
 .crop-tool-modal .crop-original-image {
@@ -2385,7 +2400,18 @@ button.image-converter-encoder-detected:hover,
 	max-height: 100%;
 	object-fit: contain;
 	display: block;
-	margin: auto;
+}
+
+/* Turned a quarter, the image shows as tall as it is wide: its width must fit
+   the crop area's height, and its height the area's width */
+.crop-tool-modal .crop-original-image.is-quarter-turned {
+	max-width: 100cqh;
+	max-height: 100cqw;
+}
+
+/* For a moment, while the crop dialog measures where the image is laid out */
+.crop-tool-modal .crop-original-image.is-measured {
+	transform: none !important;
 }
 
 /* Remove the separate overlay div since we're using box-shadow */
@@ -2400,6 +2426,11 @@ button.image-converter-encoder-detected:hover,
 	pointer-events: auto;
 	cursor: move;
 	z-index: 2;
+}
+
+/* Untouched, the selection is the whole image: a drag inside it draws a new one */
+.crop-tool-modal .selection-area.is-whole-image {
+	cursor: crosshair;
 }
 
 .crop-tool-modal .resize-handle {
@@ -2577,11 +2608,6 @@ button.image-converter-encoder-detected:hover,
 	justify-content: flex-end;
 	gap: var(--size-2-3);
 	background-color: var(--background-secondary);
-	position: absolute;
-	bottom: 0;
-	left: 0;
-	right: 0;
-	z-index: 3;
 }
 
 .crop-tool-modal .crop-modal-buttons button {
@@ -2611,8 +2637,16 @@ button.image-converter-encoder-detected:hover,
 	background-color: var(--interactive-accent-hover);
 }
 
+/* Save is off while a save is under way */
+.crop-tool-modal .crop-modal-buttons button:first-child:disabled,
+.crop-tool-modal .crop-modal-buttons button:first-child:disabled:hover {
+	opacity: 0.5;
+	cursor: progress;
+	background-color: var(--interactive-accent);
+}
+
 .crop-tool-modal .crop-modal-content {
-	flex: 1;
+	min-height: 0;
 	overflow: hidden;
 	position: relative;
 	padding: 16px;
@@ -2717,10 +2751,30 @@ button.image-converter-encoder-detected:hover,
 	background: var(--background-modifier-hover);
 }
 
+/* In perspective mode the turn, flip, rotation and zoom controls do nothing: dimmed, they do not move */
+.crop-tool-modal .transform-button:disabled,
+.crop-tool-modal .control-group:has(.slider:disabled) {
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+.crop-tool-modal .transform-button:disabled:hover {
+	background: var(--background-secondary);
+}
+
+.crop-tool-modal .slider:disabled::-webkit-slider-thumb {
+	cursor: not-allowed;
+}
+
+.crop-tool-modal .slider:disabled::-moz-range-thumb {
+	cursor: not-allowed;
+}
+
 /* Rotate / Zoom slider */
 .crop-tool-modal .image-controls {
 	display: flex;
-	gap: 20px;
+	flex-wrap: wrap;
+	gap: 6px 20px;
 	padding: 6px 0px;
 	border-bottom: 1px solid var(--background-modifier-border);
 }
@@ -2729,7 +2783,8 @@ button.image-converter-encoder-detected:hover,
 	display: flex;
 	align-items: center;
 	gap: 8px;
-	flex: 1;
+	flex: 1 1 160px;
+	min-width: 0;
 }
 
 .crop-tool-modal .control-label {
@@ -2739,6 +2794,7 @@ button.image-converter-encoder-detected:hover,
 
 .crop-tool-modal .slider {
 	flex: 1;
+	min-width: 0;
 	height: 6px;
 	appearance: none;
 	-webkit-appearance: none;
@@ -2774,11 +2830,12 @@ button.image-converter-encoder-detected:hover,
 
 /* Mobile-specific styles */
 @media screen and (max-width: 768px) {
+	/* The whole window, but for a margin */
 	.crop-tool-modal .modal {
-		width: calc(100% - var(--size-4-4));
-		height: calc(100% - var(--size-4-4));
-		max-height: 90vh;
-		margin: var(--size-4-2);
+		width: calc(100vw - var(--size-4-4));
+		height: calc(100vh - var(--size-4-4));
+		max-width: none;
+		max-height: none;
 	}
 
 	.crop-tool-modal .crop-modal-header {
