@@ -195,3 +195,6 @@ Anya moves through the containers, closing on the nearest spot, Hector reappears
 He thrusts a hand out and the tentacle judders, slowing in its descent toward Anya. "Agh!" Hector snarls in surprise and a couple droplets of blood fall from his nose, catching on his upper lip.
 
 Neith staggers, the tentacle flickers before continuing on its course.
+
+---
+
