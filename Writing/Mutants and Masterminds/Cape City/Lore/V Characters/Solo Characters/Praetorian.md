@@ -22,18 +22,18 @@ Marcus enlisted shortly after, lying about his age to join with the United State
 In the ensuing years of the war, and for several after, Russo continued to lead charges against the new foes who stood against the sigil of freedom that was the United States, alongside many allies including his longtime comrade, Blind Justice. Then the Second Red Scare gripped America and everything changed, again. The same government he had dedicated himself to, now treated him as the enemy. Despite his identity being already known to the government, less than a year after the HUAC called for the de-masking of every Mystery Man operating on US soil or under US jurisdiction, Marcus Russo disappeared...
 
 **Statblock:**
-STR 12/3 STA 7 AGL 2 DEX 2 FGT 7 INT 1 AWE 3 PRE 3
+STR 15/5 STA 7 AGL 1 DEX 0 FGT 5 INT 2 AWE 1 PRE 2
 
-**SKILLS:** Athletics 0 (+3/+12), Close Combat: Unarmed 4 (+11), Deception 0 (+3), Expertise: Military 6 (+7), Expertise: Tactics 6 (+7), Insight 2 (+5), Intimidation 2 (+5), Perception 0 (+3), Persuasion 0 (+3), Ranged Combat: Hellfire Control 6 (+8), Stealth 0 (+2), Vehicles 2 (+4)
+**SKILLS:** Athletics 7 (+12/+22), Close Combat: Unarmed 3 (+), Deception 0 (+3), Expertise: Military 8 (+10), Expertise: Tactics 4 (+6), Insight 0 (+1), Intimidation 0 (+2), Perception 0 (+1), Persuasion 0 (+2), Ranged Combat: Hellfire Control 6 (+6), Stealth 0 (+1), Vehicles 4 (+4)
 
-**ADVANTAGES:** Inspire 3, Leadership, Power Attack, Teamwork
+**ADVANTAGES:** Improved Defense, Inspire 2, Interpose, Leadership, Power Attack, Teamwork
 
-**POWERS:** **Enhanced Strength 4** (3 tons/100 ktons, *Flaws:* Limited to Lifting), **Flight 10** (2000 MPH), **Hellfire Control Array** (*Alternate Powers:* **Emotion Control** (Affliction 8, *Extras:* Cumulative, Perception Range, *Flaws:* Limited Emotion {hope only}), **Hellfire Weapon (barrier)** (Create 8, *Extras:* Movable, Stationary, Tether, *Flaws:* Noticeable {glowing red eyes}), **Hellfire Weapon** (Blast 12, *Flaws:* Noticeable {glowing red eyes}), **Unnatural Strength** (Enhanced Strength 15, *Flaws:* Limited to Lifting {6 ranks})), **Impervious Toughness 5**, **Protection 7**
+**POWERS:** **Flight 12** (8000 MPH, Dynamic, *Alternate Powers:* **AE Unnatural Strength** (Enhanced Strength 14 (12.5 ktons; Limited to Lifting); Leaping 10 (1 mile))), **Hellfire Control Array** (*Alternate Powers:* **Emotion Control** (Affliction 8, *Extras:* Cumulative, Perception Range, *Flaws:* Limited Emotion {hope only}), **Hellfire Weapon (barrier)** (Create 8, *Extras:* Movable, Stationary, Tether, *Flaws:* Noticeable {glowing red eyes}), **Hellfire Weapon** (Blast 12, *Flaws:* Noticeable {glowing red eyes}), **The Impossible Man** (Enhanced Strength 10, Impervious 7, Protection 8)
 
-**OFFENSES:** Initiative +2
+**OFFENSES:** Initiative +1
 
-Hellfire Weapon +8 (Ranged Damage 12), Unarmed +11 (Damage 3/12)
+Hellfire Weapon +6 (Ranged Damage 12), Unarmed +8 (Damage DC 20/30)
 
-**DEFENSES:** Dodge 10, Parry 10, Fortitude 11, Toughness 7 (14, Impervious 5), Will 9
+**DEFENSES:** Dodge 8, Parry 7, Fortitude 7, Toughness 7 (14, Impervious 5), Will 9
 
 **COMPLICATIONS:**
