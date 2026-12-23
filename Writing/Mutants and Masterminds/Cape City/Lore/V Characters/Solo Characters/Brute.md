@@ -48,6 +48,6 @@ Throw +4 (Damage 4/10), Unarmed +11 (Damage 4/10)
 
 **DEFENSES:** Dodge 6, Parry 6, Fortitude 10, Toughness 10, Will 6  
 
-**COMPLICATIONS:** **Enemy** {Miroslav Suchara Sr.}, **Monstrous**, **Prejudice** {Miro is a Deviant, created during the Bay City Blast}, **Quirk** {Clumsy, Protect the Weak}  
+**COMPLICATIONS:** **Enemy** (Miroslav Suchara Sr.), **Monstrous**, **Prejudice** (Miro is a Deviant, created during the Bay City Blast), **Quirk** (Clumsy, Protect the Weak) 
 
 
