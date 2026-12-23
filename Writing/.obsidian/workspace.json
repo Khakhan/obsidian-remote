@@ -22,6 +22,16 @@
             }
           },
           {
+            "id": "7325082fe3b22f49",
+            "type": "leaf",
+            "state": {
+              "type": "swar8080/AVAILABLE_PLUGIN_UPDATES",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin Updates"
+            }
+          },
+          {
             "id": "bcfc9ddaef4b1d54",
             "type": "leaf",
             "state": {
@@ -49,7 +59,8 @@
               "title": "Yaoguai"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -223,7 +234,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "af7f546681b4905a",
+  "active": "7325082fe3b22f49",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
