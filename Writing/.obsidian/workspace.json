@@ -22,16 +22,6 @@
             }
           },
           {
-            "id": "7325082fe3b22f49",
-            "type": "leaf",
-            "state": {
-              "type": "swar8080/AVAILABLE_PLUGIN_UPDATES",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Plugin Updates"
-            }
-          },
-          {
             "id": "bcfc9ddaef4b1d54",
             "type": "leaf",
             "state": {
@@ -234,10 +224,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7325082fe3b22f49",
+  "active": "bcfc9ddaef4b1d54",
   "lastOpenFiles": [
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Boson.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
