@@ -188,6 +188,8 @@ In the distance, an ear-ringing _BOOOOOONG_ echoes amid the containers. A manic 
 
 ---
 
+Finn lays still on the floor of the warehouse, shallow breaths making his chest rise and fall as he lays sprawled across the ground.
+
 The mental picture of the warehouse that Hector had provided shifted, shuddered and changed. One by one the blank spots changed, filling in, as the surroundings altered in real-time.
 
 Anya moves through the containers, closing on the nearest spot, Hector reappears near her without a sound. "Atlanta is closing on the far end. Pincer maneuver." He flickers through the empty space, a singular step taking him much further than it should. "Naomi is *pissed.*" His head snaps around and his eyes go wide. "Oh hell! INCOMING." A writhing black tentacle snakes over a container, smashing it aside and darts towards Anya. Hector vanishes out from underneath the falling container, reappearing on top of a nearby stack.
