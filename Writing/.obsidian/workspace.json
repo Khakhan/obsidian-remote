@@ -25,18 +25,6 @@
             }
           },
           {
-            "id": "684ae59eb73af781",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.16.2"
-            }
-          },
-          {
             "id": "bcfc9ddaef4b1d54",
             "type": "leaf",
             "state": {
@@ -44,10 +32,23 @@
               "state": {
                 "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Praetorian"
+            }
+          },
+          {
+            "id": "e4b26c004f3823cc",
+            "type": "leaf",
+            "state": {
+              "type": "swar8080/AVAILABLE_PLUGIN_UPDATES",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Plugin Updates"
             }
           },
           {
@@ -79,7 +80,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -253,7 +254,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "684ae59eb73af781",
+  "active": "e4b26c004f3823cc",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Livevolt.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
