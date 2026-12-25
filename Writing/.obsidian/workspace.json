@@ -25,33 +25,6 @@
             }
           },
           {
-            "id": "bcfc9ddaef4b1d54",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Praetorian"
-            }
-          },
-          {
-            "id": "e4b26c004f3823cc",
-            "type": "leaf",
-            "state": {
-              "type": "swar8080/AVAILABLE_PLUGIN_UPDATES",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Plugin Updates"
-            }
-          },
-          {
             "id": "a46876666e7f82c7",
             "type": "leaf",
             "state": {
@@ -59,7 +32,10 @@
               "state": {
                 "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Seen"
@@ -73,14 +49,34 @@
               "state": {
                 "file": "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "3 Wreck Room Shenanigans"
             }
+          },
+          {
+            "id": "eb650f7203a23f79",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Power Levels.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Power Levels"
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -178,7 +174,8 @@
               "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "2a9c48663ec8c5dd",
@@ -254,18 +251,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "e4b26c004f3823cc",
+  "active": "eb650f7203a23f79",
   "lastOpenFiles": [
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Livevolt.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
     "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
+    "Power Levels.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Livevolt.md",
     "Neon Apocalypse/Living in the World After.md",
     "Neon Apocalypse/Places of the World After.md",
     "Neon Apocalypse/Creatures of the World After.md",
     "Mutants and Masterminds/Cape City/Lore/VI Rules/Advantages.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Yaoguai.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Boson.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
@@ -281,7 +279,6 @@
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Instructor.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fulcrum.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Timah.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/App A - Character Roster.md",
     "Player Posts/Player Applications",
     "Pathfinder 2E/Mechanics",
     "Tales From Level 12",
