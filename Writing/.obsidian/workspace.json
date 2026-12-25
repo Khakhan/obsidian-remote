@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
+                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Xiezhi.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Brute"
+              "title": "Xiezhi"
             }
           },
           {
@@ -74,9 +74,26 @@
               "icon": "lucide-file",
               "title": "Chapter IV Iron Man"
             }
+          },
+          {
+            "id": "954bad6813ba7118",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Writing/1.2 Interlude 2.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "1.2 Interlude 2"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -251,17 +268,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0b5a567a0a5e127b",
+  "active": "954bad6813ba7118",
   "lastOpenFiles": [
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
     "Mutants and Masterminds/Oubliette/Chapter IV Iron Man.md",
+    "Mutants and Masterminds/Cape City/Writing/1.2 Interlude 2.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Xiezhi.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
+    "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
     "Mutants and Masterminds/Oubliette/Chapter III ecnegludnI lfeS sseldniM.md",
     "Mutants and Masterminds/Oubliette/Chapter II Fledgling.md",
     "Mutants and Masterminds/Oubliette/Chapter I Vindicated.md",
     "Power Levels.md",
-    "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Livevolt.md",
     "Neon Apocalypse/Living in the World After.md",
@@ -271,14 +290,12 @@
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Yaoguai.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Boson.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Xiezhi.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Whisper.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Vox Populi.md",
     "Mutants and Masterminds/Cape City/Lore/II Life/Espers.md",
     "Mutants and Masterminds/Cape City/Lore/II Life/Nephilim.md",
     "Mutants and Masterminds/Cape City/Lore/II Life/Metahumans.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Jackie Angel.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fenghuang.md",
     "Player Posts/Player Applications",
     "Pathfinder 2E/Mechanics",
     "Tales From Level 12",
