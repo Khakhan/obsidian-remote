@@ -15,10 +15,25 @@
               "state": {
                 "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Brute"
+            }
+          },
+          {
+            "id": "684ae59eb73af781",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.16.2"
             }
           },
           {
@@ -63,7 +78,8 @@
               "title": "3 Wreck Room Shenanigans"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -237,7 +253,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "af7f546681b4905a",
+  "active": "684ae59eb73af781",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
