@@ -91,9 +91,26 @@
               "icon": "lucide-file",
               "title": "1.2 Interlude 2"
             }
+          },
+          {
+            "id": "24115500813a4edf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Vox Populi.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Vox Populi"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -267,8 +284,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0b5a567a0a5e127b",
+  "active": "954bad6813ba7118",
   "lastOpenFiles": [
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Vox Populi.md",
     "Mutants and Masterminds/Cape City/Writing/1.2 Interlude 2.md",
     "Mutants and Masterminds/Oubliette/Chapter IV Iron Man.md",
     "Mutants and Masterminds/Cape City/Writing/1.1 Interlude 1.md",
@@ -291,7 +309,6 @@
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Boson.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Whisper.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Vox Populi.md",
     "Mutants and Masterminds/Cape City/Lore/II Life/Espers.md",
     "Mutants and Masterminds/Cape City/Lore/II Life/Nephilim.md",
     "Mutants and Masterminds/Cape City/Lore/II Life/Metahumans.md",
