@@ -42,23 +42,6 @@
             }
           },
           {
-            "id": "954bad6813ba7118",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mutants and Masterminds/Cape City/Writing/1.2 Interlude 2.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "1.2 Interlude 2"
-            }
-          },
-          {
             "id": "24115500813a4edf",
             "type": "leaf",
             "state": {
@@ -74,8 +57,26 @@
               "icon": "lucide-file",
               "title": "2 A Second Chance at First Impressions"
             }
+          },
+          {
+            "id": "3f27b274bbaf5849",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Lore/VI Rules/Power Effects.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Power Effects"
+            }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -249,18 +250,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a46876666e7f82c7",
+  "active": "3f27b274bbaf5849",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Writing/2 A Second Chance at First Impressions.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Vox Populi.md",
     "Mutants and Masterminds/Cape City/Writing/1.2 Interlude 2.md",
+    "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Vox Populi.md",
     "Mutants and Masterminds/Oubliette/Chapter IV Iron Man.md",
     "Mutants and Masterminds/Cape City/Lore/VI Rules/Advantages.md",
     "Mutants and Masterminds/Cape City/Writing/1.1 Interlude 1.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Xiezhi.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
-    "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
     "Mutants and Masterminds/Oubliette/Chapter III ecnegludnI lfeS sseldniM.md",
     "Mutants and Masterminds/Oubliette/Chapter II Fledgling.md",
