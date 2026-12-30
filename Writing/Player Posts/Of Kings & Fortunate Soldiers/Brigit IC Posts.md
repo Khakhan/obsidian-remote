@@ -2,4 +2,4 @@ A tall, powerfully built young woman steps towards the gate, pushing a hood back
 
 "Lady Brigit Somer, representing the family DuBois."
 
-A calm demeanor follows Brigit, as she waits to make her way past the gates. Once past the gate, the confident stride becomes one slightly more uneasy, one of an individual more accustomed to the ways of battle than the types of frivolities in this area. 
+A calm demeanor follows Brigit, as she waits to make her way past the gates. The gait of one inclined to patience and waiting undetermined amounts of time, ready to respond. Once past the gate, the confident stride becomes one slightly more uneasy, one of an individual more accustomed to the ways of battle than the types of frivolities in this area. 
