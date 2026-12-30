@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Player Posts/Of Kings & Fortunate Soldiers/Lady Brigit Somer.md",
+                "file": "Player Posts/Of Kings & Fortunate Soldiers/Brigit IC Posts.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Lady Brigit Somer"
+              "title": "Brigit IC Posts"
             }
           },
           {
@@ -157,7 +157,8 @@
               "title": "Source Control"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       },
       {
         "id": "2a9c48663ec8c5dd",
@@ -233,14 +234,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "243f47418e9f22af",
+  "active": "c5629944d440c228",
   "lastOpenFiles": [
-    "Player Posts/Splintered State/Grizz IC Posts.md",
     "Player Posts/Of Kings & Fortunate Soldiers/Brigit IC Posts.md",
+    "Player Posts/Of Kings & Fortunate Soldiers/Lady Brigit Somer.md",
+    "Player Posts/Splintered State/Grizz IC Posts.md",
     "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
     "Mutants and Masterminds/Cape City/Work-in-Progress/Power Levels.md",
-    "Player Posts/Of Kings & Fortunate Soldiers/Lady Brigit Somer.md",
     "Player Posts/Of Kings & Fortunate Soldiers",
     "Kythera/Mechanics/Remixing Victory Points.md",
     "Kythera/Timeline & History of Elsir Vale.md",
