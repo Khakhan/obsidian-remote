@@ -340,6 +340,10 @@
       "icon": "lucide-flag",
       "color": "red"
     },
+    "Mutants and Masterminds/Cape City/Misc. Writing/Catching the Bus.md": {
+      "icon": "lucide-feather",
+      "color": "purple"
+    },
     "Mutants and Masterminds/Cape City/Work-in-Progress/Hollow Earth.md": {
       "icon": "lucide-construction",
       "color": "red"
@@ -386,10 +390,6 @@
     "Mutants and Masterminds/Cape City/Writing/Initiative.md": {
       "icon": "lucide-calculator",
       "color": "red"
-    },
-    "Mutants and Masterminds/Misc. Writing/Catching the Bus.md": {
-      "icon": "lucide-feather",
-      "color": "purple"
     },
     "Mutants and Masterminds/Oubliette/Chapter 0 Prologue.md": {
       "icon": "lucide-feather",
