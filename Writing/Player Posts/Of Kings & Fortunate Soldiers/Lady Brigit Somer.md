@@ -21,7 +21,7 @@ Among friends, Brig can usually be found with an easy smile on her freckled face
 
 **Heritage:** Dragonblood (Divine, diabolic)
 
-**Background:** Warrior (provisionally)
+**Background:** Warrior
 
 **Party Role:** Tank, face, healer (secondary)
 
