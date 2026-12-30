@@ -8,6 +8,7 @@
   "autoPullInterval": 0,
   "autoPullOnBoot": true,
   "gitTimeout": 120,
+  "importShellEnvironment": true,
   "autoCommitGlobMode": "exclude",
   "autoCommitGlobs": "",
   "disablePush": false,
