@@ -23,7 +23,7 @@ Among friends, Brig can usually be found with an easy smile on her freckled face
 
 **Background:** Warrior (provisionally)
 
-**Party Role:** Tank, healer (secondary)
+**Party Role:** Tank, face, healer (secondary)
 
 **Edicts:** try to redeem those who commit wicked deeds, show compassion to others regardless of their authority or station; be peaceful, choose and perfect an art, lead by example, see the beauty in all things
 
