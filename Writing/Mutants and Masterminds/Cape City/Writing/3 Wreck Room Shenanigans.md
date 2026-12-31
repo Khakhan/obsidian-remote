@@ -200,4 +200,6 @@ Neith staggers, the tentacle flickers before continuing on its course.
 
 ---
 
-Hector snapped a wrist across his lip, clearing the crimson smear on his lip, his eyes never leaving Neith. A sharp jerk of his head is the only indication of a response to Anya as his stance shifts. His center of mass shifts as his elbows come in close to his body, a sharp exhalation 
+Hector snapped a wrist across his lip, clearing the crimson smear on his lip, his eyes never leaving Neith. A sharp jerk of his head is the only indication of a response to Anya as his stance shifts. His center of mass shifts as his elbows come in close to his body, a sharp exhalation accompanying a sharp slice through the air. "Get. Her." A thunderous *BOOM* follows his words as Atlanta appears, ricocheting off a dozen surfaces before, impossibly, colliding with the air to redirect into a straight on trajectory gathering speed towards their instructor. 
+
+Naomi's eyes, filled with the same flickering black energy that lined her vicious tendrils, widen and she makes a move to divert out of the way, attempting to dive to the side. 
