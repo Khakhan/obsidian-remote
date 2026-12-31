@@ -34,20 +34,20 @@ When the city named the group the Bastion, the people of Bay City did not know t
 Miro is incapable of harm, but the people he watches over are not. As long as is needed, the towering Brute will take the hit for the little guy.
 
 **Statblock:**
-STR 13/4 STA 10/4 AGL 1 DEX 0 FGT 6 INT 2 AWE 2 PRE 3  
+STR 5 STA 5 AGL 3 DEX 1 FGT 6 INT 0 AWE 2 PRE 2  
 
-**SKILLS:** Close Combat: Unarmed 5 (+11), Deception 8 (+11), Expertise: Art 8 (+10), Insight 3 (+5), Intimidation 6 (+9), Perception 4 (+6), Persuasion 3 (+6), Technology 1 (+3)  
+**SKILLS:** Athletics 6 (+11), Close Combat: Unarmed 3 (+9), Deception 0 (+2), Expertise: Art 7 (+7), Insight 0 (+2), Intimidation 8 (+10), Perception 5 (+7) [Threat Detection], Persuasion 0 (+2), Stealth 0 (+3), Treatment 3 (+3)
 
-**ADVANTAGES:** Daze (Deception), Eidetic Memory, Fast Grab, Improved Critical: Unarmed, Improved Grab, Improved Hold, Ranged Attack 4, Takedown, Teamwork  
+**ADVANTAGES:** Diehard, Languages (English, Polish, Russian), Interpose
 
-**POWERS:** **Absorbed Explosion** Enhanced Attributes 15 {STR +9, STA +6}, Impervious Toughness 8, Enhanced Strength 6 {12 ktons}, _Flaws:_ Limited to Lifting, **Adaptive Immunity** Immunity 10 {Aging, Disease, All Environmental Conditions, Poison, Sleep, Starvation}, _Flaws:_ Limited to Half Effect {Aging}; Regeneration 2, _Extras:_ Persistent, **Adept Mind** Quickness 4, _Advantages:_ Eidetic Memory, _Flaws:_ Limited to Mental, **Psychic Static** Immunity 10 {Mental Effects}, _Flaws:_ Limited to Half Effect, Side Effect {Dazed & Vulnerable} 
+**POWERS:** **Indestructible** (Immortality 2 )
 
 **OFFENSES:** Initiative +1  
 
 Throw +4 (Damage 4/10), Unarmed +11 (Damage 4/10)  
 
-**DEFENSES:** Dodge 6, Parry 6, Fortitude 10, Toughness 10, Will 6  
+**DEFENSES:** Dodge 9, Parry 9, Fortitude 10, Toughness 5, Will 6  
 
-**COMPLICATIONS:** **Enemy** (Miroslav Suchara Sr.), **Monstrous**, **Prejudice** (Miro is a Deviant, created during the Bay City Blast), **Quirk** (Clumsy, Protect the Weak) 
+**COMPLICATIONS:** **Enemy** (Miroslav Suchara Sr.), **Motivation** (Miro wants to protect and save people. He'll fight if he has to, but his focus is on defending others), **Prejudice** (Miro is a Deviant, created during the Bay City Blast), **Quirk** (Protect the Weak) 
 
 
