@@ -200,3 +200,4 @@ Neith staggers, the tentacle flickers before continuing on its course.
 
 ---
 
+Hector snapped a wrist across his lip, clearing the crimson smear on his lip, his eyes never leaving Neith. A sharp jerk of his head is the only indication of a response to Anya as his stance shifts. His center of mass shifts as his elbows come in close to his body, a sharp exhalation 

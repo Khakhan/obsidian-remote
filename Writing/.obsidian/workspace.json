@@ -8,23 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a46876666e7f82c7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Seen"
-            }
-          },
-          {
             "id": "243f47418e9f22af",
             "type": "leaf",
             "state": {
@@ -47,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mutants and Masterminds/Cape City/Writing/2 A Second Chance at First Impressions.md",
+                "file": "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,28 +38,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2 A Second Chance at First Impressions"
-            }
-          },
-          {
-            "id": "cec12a01f52f4b02",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Brute"
+              "title": "3 Wreck Room Shenanigans"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -250,9 +216,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cec12a01f52f4b02",
+  "active": "24115500813a4edf",
   "lastOpenFiles": [
     "Player Posts/Of Kings & Fortunate Soldiers/Brigit IC Posts.md",
+    "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
     "Mutants and Masterminds/Cape City/Writing/2 A Second Chance at First Impressions.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
@@ -263,7 +230,6 @@
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
     "Player Posts/Of Kings & Fortunate Soldiers/Lady Brigit Somer.md",
     "Player Posts/Splintered State/Grizz IC Posts.md",
-    "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
     "Mutants and Masterminds/Cape City/Work-in-Progress/Power Levels.md",
     "Player Posts/Of Kings & Fortunate Soldiers",
     "Kythera/Mechanics/Remixing Victory Points.md",
