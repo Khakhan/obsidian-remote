@@ -48,7 +48,7 @@ STR 5 STA 5 AGL 3 DEX 1 FGT 6 INT 0 AWE 2 PRE 2
 > 
 > **Armored Warrior** Strength-based Damage 3, Dangerous 1; Protection 5, Impervious Toughness 5
 > 
-> **Fire Rescue** Enhanced Strength 2, Enhanced Lifting 2 (3 tons), Extra Limbs 2, Immunity 11 (Fire effects, Smoke inhalation), Senses 1 (Accurate Hearing)
+> **Fire Rescue** Enhanced Strength 2, Enhanced Lifting 2 (12 tons), Extra Limbs 2, Immunity 11 (Fire effects, Smoke inhalation), Senses 1 (Accurate Hearing)
 > 
 > **Super Strength** Enhanced Strength 7, Enhanced Lifting 6 (6 kilotons), Protection 10
  
