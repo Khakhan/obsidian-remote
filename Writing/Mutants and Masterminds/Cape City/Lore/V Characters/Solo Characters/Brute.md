@@ -41,6 +41,16 @@ STR 5 STA 5 AGL 3 DEX 1 FGT 6 INT 0 AWE 2 PRE 2
 **ADVANTAGES:** Diehard, Languages (English, Polish, Russian), Interpose
 
 **POWERS:** **Indestructible** (Immortality 2 (1 week), Immunity 10 (Life Support), Regeneration 5 (Every 2 rounds)); **Nemesis Form** Variable 6 (30 points; physical powers), Reaction, Limited to response to danger, Uncontrolled; **Threat Detection** (Enhanced Advantages (Focus: Threat Detection); Senses 1 (Danger Awareness))
+
+> **Power Settings**
+> 
+> **Aquatic Adaptation** Immunity 3 (Drowning, Environmental cold & pressure), Movement 1 (Environmental Adaptation: Under water), Swimming 6 (30 mph)
+> 
+> **Armored Warrior** Strength-based Damage 3, Dangerous 1; Protection 5, Impervious Toughness 5
+> 
+> **Fire Rescue** Enhanced Strength 2, Enhanced Lifting 2 (3 tons), Extra Limbs 2, Immunity 11 (Fire effects, Smoke inhalation), Senses 1 (Accurate Hearing)
+> 
+> **Super Strength** Enhanced Strength 7, Enhanced Lifting 6 (6 kilotons), Protection 10
  
 **OFFENSES:** Initiative +1  
 
