@@ -340,23 +340,7 @@
       "icon": "lucide-flag",
       "color": "red"
     },
-    "Mutants and Masterminds/Cape City/Work-in-Progress/Hollow Earth.md": {
-      "icon": "lucide-construction",
-      "color": "red"
-    },
-    "Mutants and Masterminds/Cape City/Work-in-Progress/Homo mermani.md": {
-      "icon": "lucide-construction",
-      "color": "red"
-    },
-    "Mutants and Masterminds/Cape City/Work-in-Progress/Lemuria.md": {
-      "icon": "lucide-construction",
-      "color": "red"
-    },
-    "Mutants and Masterminds/Cape City/Work-in-Progress/Telepathy (HERO 6).md": {
-      "icon": "lucide-construction",
-      "color": "red"
-    },
-    "Mutants and Masterminds/Cape City/Work-in-Progress/Vampires.md": {
+    "Mutants and Masterminds/Cape City/Lore/Work-in-Progress/Hollow Earth.md": {
       "icon": "lucide-construction",
       "color": "red"
     },
@@ -496,6 +480,22 @@
     },
     "Ω Assets/Templates/Unicode Icons.md": {
       "icon": "templater-icon",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/Work-in-Progress/Homo mermani.md": {
+      "icon": "lucide-construction",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/Work-in-Progress/Lemuria.md": {
+      "icon": "lucide-construction",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/Work-in-Progress/Telepathy (HERO 6).md": {
+      "icon": "lucide-construction",
+      "color": "red"
+    },
+    "Mutants and Masterminds/Cape City/Lore/Work-in-Progress/Vampires.md": {
+      "icon": "lucide-construction",
       "color": "red"
     }
   },
