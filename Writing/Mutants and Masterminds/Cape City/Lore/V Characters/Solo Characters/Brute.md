@@ -40,8 +40,8 @@ STR 5 STA 5 AGL 3 DEX 1 FGT 6 INT 0 AWE 2 PRE 2
 
 **ADVANTAGES:** Diehard, Languages (English, Polish, Russian), Interpose
 
-**POWERS:** **Indestructible** (Immortality 2 )
-
+**POWERS:** **Indestructible** (Immortality 2 (1 week), Immunity 10 (Life Support), Regeneration 5 (Every 2 rounds)); **Nemesis Form** Variable 6 (30 points; physical powers), Reaction, Limited to response to danger, Uncontrolled; **Threat Detection** (Enhanced Advantages (Focus: Threat Detection); Senses 1 (Danger Awareness))
+ 
 **OFFENSES:** Initiative +1  
 
 Throw +4 (Damage 4/10), Unarmed +11 (Damage 4/10)  
