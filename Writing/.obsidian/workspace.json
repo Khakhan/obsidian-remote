@@ -40,6 +40,23 @@
               "icon": "lucide-file",
               "title": "3 Wreck Room Shenanigans"
             }
+          },
+          {
+            "id": "a8021ce8e3cbbb7e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Our Deepest Fear.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Our Deepest Fear"
+            }
           }
         ]
       }
@@ -218,8 +235,8 @@
   "active": "243f47418e9f22af",
   "lastOpenFiles": [
     "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
-    "Player Posts/Of Kings & Fortunate Soldiers/Brigit IC Posts.md",
     "Mutants and Masterminds/Cape City/Our Deepest Fear.md",
+    "Player Posts/Of Kings & Fortunate Soldiers/Brigit IC Posts.md",
     "Mutants and Masterminds/Cape City/Writing/2 A Second Chance at First Impressions.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
