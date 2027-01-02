@@ -59,17 +59,24 @@
             }
           },
           {
-            "id": "d8a8362dc3baf339",
+            "id": "7ae0d51560568a58",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Praetorian"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -244,10 +251,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d8a8362dc3baf339",
+  "active": "3b0f6c9e7dbbe2cb",
   "lastOpenFiles": [
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fallen.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Harbinger.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Hippokrates.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Ice Queen.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Instructor.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Jackie Angel.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Boson.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fallen.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Blindspot.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md",
     "Player Posts/Of Kings & Fortunate Soldiers/Brigit IC Posts.md",
     "Player Posts/Splintered State/Grizz IC Posts.md",
@@ -259,7 +273,6 @@
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Xiezhi.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Sparrow.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Neith.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Harbinger.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Seen.md",
     "Mutants and Masterminds/Cape City/Lore/Work-in-Progress/Power Levels.md",
     "Player Posts/Of Kings & Fortunate Soldiers",
@@ -267,14 +280,8 @@
     "Kythera/Timeline & History of Elsir Vale.md",
     "Kythera/The Rise and Fall of Old Rhest and Rhestilor.md",
     "Kythera/Ancient Dwarves of the Elsir Vale – Deep Lore.md",
-    "Kythera/The Red Hand of Doom.md",
     "Kythera/Mechanics",
     "Kythera",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Solar Flare.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Timah.md",
-    "Mutants and Masterminds/Cape City/Lore/VI Rules/Advantages.md",
-    "Mutants and Masterminds/Cape City/Lore/VI Rules/Animals.md",
-    "Mutants and Masterminds/Cape City/Lore/VI Rules/Power Effects.md",
     "Player Posts/Player Applications",
     "Pathfinder 2E/Mechanics",
     "Tales From Level 12",

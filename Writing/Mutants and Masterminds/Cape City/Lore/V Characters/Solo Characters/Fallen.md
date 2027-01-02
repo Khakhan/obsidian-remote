@@ -20,7 +20,7 @@ STR 6, STA 7, AGL 0, DEX 4, FGT 5, INT 5, AWE 4, PRE 4
 
 **ADVANTAGES:** Artificer, Jack of All Trades, Ritualist, Ultimate Effort (Magic)
 
-**POWERS:** **Other Being** Comprehend Languages 3, Immortality 2 (1 week), Immunity 11 (Aging, Life Support), Senses (Acute, Analytical Hellfire Awareness, Darkvision); **Hellfire Blast** 
+**POWERS:** **Other Being** Comprehend Languages 3, Immortality 2 (1 week), Immunity 11 (Aging, Life Support), Senses (Acute, Analytical Hellfire Awareness, Darkvision); **Hellfire Blast** Ranged Hellfire Damage 15, Affects Insubstantial 2, Extended Range 6 (*Alternate Powers:* **AE Amnesia** )
 
 **OFFENSES:**
 
