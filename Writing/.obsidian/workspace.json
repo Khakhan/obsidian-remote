@@ -59,20 +59,13 @@
             }
           },
           {
-            "id": "060294c9950228db",
+            "id": "d8a8362dc3baf339",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Praetorian"
+              "title": "New tab"
             }
           }
         ],
@@ -251,10 +244,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "060294c9950228db",
+  "active": "d8a8362dc3baf339",
   "lastOpenFiles": [
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Fallen.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
+    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Dusk.md",
     "Player Posts/Of Kings & Fortunate Soldiers/Brigit IC Posts.md",
     "Player Posts/Splintered State/Grizz IC Posts.md",
     "Player Posts/Of Kings & Fortunate Soldiers/Lady Brigit Somer.md",
@@ -262,7 +256,6 @@
     "Mutants and Masterminds/Cape City/Writing/3 Wreck Room Shenanigans.md",
     "Mutants and Masterminds/Cape City/Writing/2 A Second Chance at First Impressions.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Brute.md",
-    "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Praetorian.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Xiezhi.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Sparrow.md",
     "Mutants and Masterminds/Cape City/Lore/V Characters/Solo Characters/Neith.md",
